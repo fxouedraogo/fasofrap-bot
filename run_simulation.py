@@ -4,7 +4,6 @@ Reproduces the full proof-of-concept: T = 4000 decisions, seed = 42.
 Outputs figures and a results report under ./results/.
 """
 
-import sys
 from pathlib import Path
 
 import matplotlib
@@ -12,13 +11,11 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).parent / "src"))
 
-from fasofrap.model import kappa_true, rational_policy, simulate, STATE_NAMES  # noqa: E402
-from fasofrap import audit  # noqa: E402
+from model import kappa_true, rational_policy, simulate, STATE_NAMES  # noqa: E402
+import audit  # noqa: E402
 
-RESULTS = Path(__file__).parent / "results"
-RESULTS.mkdir(exist_ok=True)
+RESULTS = Path(__file__).parent
 
 T, SEED = 4000, 42
 

@@ -40,9 +40,9 @@ IRS > 0 ⟺ the official refutes *less* than a Bayesian rational agent would
   (const: p = 0.28; prev_AMEND: p = 0.14) — a deliberate illustration of the
   low-sample limits any real-world audit will face.
 
-Full tables: [`results/results.md`](results/results.md).
-Figures: calibration audit (`results/fig1_calibration.png`) and deference
-curves vs. the rational benchmark (`results/fig2_deference.png`).
+Full tables: [`results.md`](results.md).
+Figures: calibration audit (`fig1_calibration.png`) and deference
+curves vs. the rational benchmark (`fig2_deference.png`).
 
 ## Reproduce
 
