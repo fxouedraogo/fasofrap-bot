@@ -14,6 +14,7 @@ When imported AI systems enter public administration, the deepest risk is not
 a single bad output but a *drift*: officials progressively rubber-stamping
 algorithmic recommendations until human judgment quietly disappears.
 FasoFRAP-Bot makes that drift **measurable**.
+The tool is named after the FRAP (Feuille de Révélation et d'Analyse de Problème), the standard working paper of francophone public-sector audit: its statistical findings are designed to feed a FRAP and support formal audit recommendations.
 
 ## The framework
 
@@ -66,11 +67,7 @@ ex-post outcome).
 
 ## Author and disclosure
 
-Built by François-Xavier Ouédraogo, Technical Inspector of Services (ITS)
-and State Statistician-Economist within the public administration of
-Burkina Faso, and doctoral candidate in applied mathematics (asymptotic and
-marginal sensitivity of risk measures in cyber loss models). Developed with
-AI-assisted coding under the author's direction and critical review. This dual practitioner-researcher role entails a conflict of
+Built by François-Xavier Ouédraogo, Technical Inspector of Services (ITS) and Economic Affairs Advisor within the public administration of Burkina Faso. He holds a Master's degree in statistical and numerical engineering and is a doctoral candidate in applied mathematics, studying the sensitivity of risk measures in cyber loss models. Developed with AI-assisted coding under the author's direction and critical review. This dual practitioner-researcher role entails a conflict of
 interest that is disclosed and discussed as part of the research itself.
 
 ## License
